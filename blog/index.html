@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<!-- paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/ --><!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en-US"> <![endif]--><!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en-US"> <![endif]--><!--[if IE 8]>    <html class="no-js lt-ie9" lang="en-US"> <![endif]--><!-- Consider adding a manifest.appcache: h5bp.com/d/Offline --><!--[if gt IE 8]><![endif]--><!--> <html class="no-js" lang="en-US"> <!--<![endif]--><html><head><meta charset="UTF-8">
+	
+	<!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+	<meta http-equiv="cleartype" content="on">
+
+	<!-- Responsive and mobile friendly stuff -->
+	<meta name="HandheldFriendly" content="True">
+	<meta name="MobileOptimized" content="320">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="/xmlrpc.php">
+
+	<title>Blog – Colbridge Web Logics</title>
+<meta name="robots" content="max-image-preview:large">
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="alternate" type="application/rss+xml" title="Colbridge Web Logics » Feed" href="/feed/">
+<link rel="alternate" type="application/rss+xml" title="Colbridge Web Logics » Comments Feed" href="/comments/feed/">
+<style id="wp-img-auto-sizes-contain-inline-css" type="text/css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css" type="text/css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id="wp-block-list-inline-css" type="text/css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css" type="text/css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-quote-inline-css" type="text/css">
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=/wp-includes/blocks/quote/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="organic-widgets-css" href="/wp-content/plugins/organic-customizer-widgets-del-me/public/css/organic-widgets-public.css?ver=1.4.17" type="text/css" media="all">
+<link rel="stylesheet" id="normalize-css" href="/wp-content/themes/quark/css/normalize.css?ver=4.1.1" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="/wp-content/themes/quark/css/font-awesome.min.css?ver=4.6.3" type="text/css" media="all">
+<link rel="stylesheet" id="gridsystem-css" href="/wp-content/themes/quark/css/grid.css?ver=1.0.0" type="text/css" media="all">
+<link rel="stylesheet" id="quark-fonts-css" href="https://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700,700italic|Arvo:400&amp;subset=latin" type="text/css" media="all">
+<link rel="stylesheet" id="style-css" href="/wp-content/themes/quark/style.css?ver=6.9.4" type="text/css" media="all">
+<link rel="stylesheet" id="organic-widgets-fontawesome-css" href="/wp-content/plugins/organic-customizer-widgets-del-me/public/css/font-awesome.css?ver=6.9.4" type="text/css" media="all">
+<script type="text/javascript" src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="/wp-content/plugins/organic-customizer-widgets-del-me/public/js/organic-widgets-public.js?ver=1.4.17" id="organic-widgets-js"></script>
+<script type="text/javascript" src="/wp-content/themes/quark/js/modernizr-min.js?ver=3.5.0" id="modernizr-js"></script>
+<script type="text/javascript" src="/wp-content/plugins/organic-customizer-widgets-del-me/public/js/jquery.backgroundbrightness.js?ver=6.9.4" id="organic-widgets-backgroundimagebrightness-js-js"></script>
+<link rel="https://api.w.org/" href="/wp-json/"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.9.4">
+
+<style>
+#bannercontainer { background: #222222 url('/wp-content/themes/quark/images/dark-noise.jpg') repeat scroll top left; }
+#footercontainer { background-color: #222222; }
+.smallprint { text-align: center; }
+</style>
+<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("/wp-content/themes/quark/images/faint-squares.jpg"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: fixed; }
+</style>
+	<link rel="icon" href="/wp-content/uploads/cropped-colbridge-site-fav-icon512x512-32x32.png" sizes="32x32">
+<link rel="icon" href="/wp-content/uploads/cropped-colbridge-site-fav-icon512x512-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/wp-content/uploads/cropped-colbridge-site-fav-icon512x512-180x180.png">
+<meta name="msapplication-TileImage" content="/wp-content/uploads/cropped-colbridge-site-fav-icon512x512-270x270.png">
+		<style type="text/css" id="wp-custom-css">
+			ol {
+    list-style: decimal;
+    margin-left: 15px;
+}
+ul {
+    list-style: square;
+    margin-left: 15px;
+}		</style>
+		</head>
+
+<body class="blog custom-background wp-theme-quark">
+
+<div id="wrapper" class="hfeed site">
+
+	<div class="visuallyhidden skip-link"><a href="#primary" title="Skip to main content">Skip to main content</a></div>
+
+	<div id="headercontainer">
+
+		<header id="masthead" class="site-header row" role="banner">
+			<div class="col grid_5_of_12 site-title">
+				<h1>
+					<a href="/" title="Colbridge Web Logics" rel="home">
+													<img src="/wp-content/uploads/colbridge-logo-ukraine.png" height="79" width="300" alt="">
+											</a>
+				</h1>
+			</div> <!-- /.col.grid_5_of_12 -->
+
+			<div class="col grid_7_of_12">
+				<div class="social-media-icons">
+					<ul><li><a href="https://twitter.com/salesforcekochi" title="Follow me on Twitter" target="_blank"><span class="fa-stack fa-lg"><i class="fa fa-square fa-stack-2x"></i><i class="fa fa-twitter fa-stack-1x fa-inverse"></i></span><span class="assistive-text">Follow me on Twitter</span></a></li><li><a href="https://linkedin.com/in/colbridge/" title="Connect with me on LinkedIn" target="_blank"><span class="fa-stack fa-lg"><i class="fa fa-square fa-stack-2x"></i><i class="fa fa-linkedin fa-stack-1x fa-inverse"></i></span><span class="assistive-text">Connect with me on LinkedIn</span></a></li><li><a href="https://www.youtube.com/watch?v=k0sqeZj_WG8&amp;list=PL5NARPUEVrvei9ldt9Zfpbi5a6jdFDaN6" title="Subscribe to me on YouTube" target="_blank"><span class="fa-stack fa-lg"><i class="fa fa-square fa-stack-2x"></i><i class="fa fa-youtube fa-stack-1x fa-inverse"></i></span><span class="assistive-text">Subscribe to me on YouTube</span></a></li></ul>				</div>
+				<nav id="site-navigation" class="main-navigation" role="navigation">
+					<h3 class="menu-toggle assistive-text">Menu</h3>
+					<div class="assistive-text skip-link"><a href="#content" title="Skip to content">Skip to content</a></div>
+					<div class="menu-main-menu-container"><ul id="menu-main-menu" class="nav-menu"><li id="menu-item-17" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-17"><a href="/">Home</a></li>
+<li id="menu-item-2054" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2054"><a href="#">Salesforce</a>
+<ul class="sub-menu">
+	<li id="menu-item-987" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-987"><a href="/salesforce-cloud-computing-training-ernakulam-kochi/" title="Salesforce Cloud Computing Training in Kochi, Kerala">Salesforce Training</a></li>
+	<li id="menu-item-1088" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1088"><a href="/stay-and-learn-salesforce-in-two-weeks/" title="Online Salesforce Training">Online Training</a></li>
+	<li id="menu-item-1136" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1136"><a href="/salesforce-admin-and-developer-exam-syllabus/" title="Admin &amp; Developer Exam Syllabus &amp; Exam Registration">Syllabus &amp; Exam</a></li>
+	<li id="menu-item-1060" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1060"><a href="/salesforce-training-testimonials/" title="Salesforce training testimonials">Testimonials</a></li>
+	<li id="menu-item-988" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-988"><a href="/salesforce-sfdc-project-development-and-customization-charges-in-kochi-ernakulam-kerala/" title="Salesforce SFDC project development and customization in Kochi, Ernakulam, Kerala">SFDC Devlopment</a></li>
+	<li id="menu-item-1127" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1127"><a href="/ecommerce-websites-commerce-cloud-customization/" title="eCommerce Websites with Commerce Cloud">Salesforce eCommerce</a></li>
+	<li id="menu-item-1144" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1144"><a href="/salesforce-jobs-and-salaries/" title="Salesforce Jobs and Salaries">Jobs and Salaries</a></li>
+</ul>
+</li>
+<li id="menu-item-2055" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2055"><a href="#">Websites</a>
+<ul class="sub-menu">
+	<li id="menu-item-1333" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1333"><a href="/website-designing-in-ernakulam-kochi-kerala/" title="Affordable Website Design">Website Design</a></li>
+	<li id="menu-item-1436" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1436"><a href="/google-pay-upi-credit-card-payment-gateway-integration-services-kochi-india/" title="Google Pay, UPI, Credit Card Payment Gateway Integration">Payment Gateway</a></li>
+	<li id="menu-item-1168" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1168"><a href="/professional-wordpress-website-development-training-in-kochi-ernakulam/" title="Professional WordPress Website Development Training in Ernakulam, Kochi">Web Design Training</a></li>
+</ul>
+</li>
+<li id="menu-item-1016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1016"><a href="/contact-us/" title="Contact Us">Contact</a></li>
+</ul></div>				</nav> <!-- /.site-navigation.main-navigation -->
+			</div> <!-- /.col.grid_7_of_12 -->
+		</header> <!-- /#masthead.site-header.row -->
+
+	</div> <!-- /#headercontainer -->
+	<div id="bannercontainer">
+		<div class="banner row">
+								</div> <!-- /.banner.row -->
+	</div> <!-- /#bannercontainer -->
+
+	<div id="maincontentcontainer">
+		
+	<div id="primary" class="site-content row" role="main">
+
+		<div class="col grid_8_of_12">
+
+			
+													
+	<article id="post-1372" class="post-1372 post type-post status-publish format-standard has-post-thumbnail sticky hentry category-news">
+					<div class="featured-post">
+				Featured post			</div>
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/news/laptops-made-in-india-for-the-world/" title="Permalink to Laptops Made in India for the World – A laptop that’s not made in China!" rel="bookmark">Laptops Made in India for the World – A laptop that’s not made in China!</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/news/laptops-made-in-india-for-the-world/" title="Posted June 9, 2020 @ 1:07 pm" rel="bookmark"><time class="entry-date" datetime="2020-06-09T13:07:48+00:00" itemprop="datePublished">June 9, 2020</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/news/" rel="category tag">News</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/news/laptops-made-in-india-for-the-world/#respond" title="Comment on Laptops Made in India for the World – A laptop that’s not made in China!">No Comments</a></span></div>							<a href="/news/laptops-made-in-india-for-the-world/" title="Permalink to Laptops Made in India for the World – A laptop that’s not made in China!">
+					<img width="792" height="300" src="/wp-content/uploads/Coconics-1000x561-1-792x300.jpg" class="attachment-post_feature_full_width size-post_feature_full_width wp-post-image" alt="Coconics - Made in India Laptops" decoding="async" fetchpriority="high">				</a>
+					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				
+<p class="has-text-align-left has-medium-font-size"><strong>India’s first laptop from Kerala’s own laptop brand ‘Coconics’ launched and available on Amazon. The laptops will be manufactured at the plant in Monvilla, Thiruvananthapuram, Kerala. It also has a capacity to produce 2,50,000 laptops annually. This comes when almost all laptops in the world are made in China. </strong></p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p>“Coconics which is being made by aiming international markets, is a perfect example of Make in India,” Chief Minister quoted Intel’s India head Nivruti Rai as having said.</p></blockquote>
+
+
+
+<p class="has-medium-font-size">The CM also stated that Coconics is not just aiming to make, sell and repair laptops, but is also focussed on taking back old laptops to create an efficient e-waste management system.</p>
+
+
+
+<p class="has-medium-font-size">The laptops are being made at Coconics’ state of the art manufacturing plant in Monvila on the outskirts of Thiruvananthapuram at Keltron’s printed circuit board making centre at Monvilla, Thiruvananthapuram, Kerala.</p>
+
+
+
+<ul class="wp-block-list"><li>Coconics will offer three laptop models initially.</li><li>C314 series is a drop and water resistant, 14-inch laptop specifically designed for businesses. </li><li><strong>Coconics Enabler C1314W – <strong>Configuration:</strong></strong> <strong>Ubuntu. Intel Dual Core i3 7100U/ 8GB DDR3L / 1TB /14.1 inch. Price: Rs.29,250</strong>.</li><li><strong>Coconics Enabler C1314W – <strong>Configuration:</strong></strong> <strong>Windows 10 Home. Intel Dual Core i3 7100U/ 8GB DDR3L / 1TB /14.1 inch. Price: <strong>Rs.</strong>35,680. Price for the 4GB/500GB variant is Rs.27,965.00.</strong> </li><li><strong>Coconics Enabler C1314W – Configuration: Windows 10 Pro. Intel Dual Core i3 7100U/ 4GB DDR3L / 500 GB /14.1 inch. Price: <strong>Rs.</strong>39,450.</strong></li><li>The CC11A is a lightweight notebook aimed at educational institutions. CC11A is an 11-inch lightweight laptop, designed specifically for the students.</li><li>CC11B is an 11-inch tablet cum notebook, with a metallic casing and trendy look. This model is easy to carry around and specifically designed for frequent travelers.</li><li>All the laptop models have a long battery back-up of 8 hours.</li></ul>
+
+
+
+<p class="has-medium-font-size">Coconics is India’s newest local OEM (original equipment manufacturer)/ODM (original design manufacturer), incubated by UST Global, Keltron, KSIDC and Acceleron labs (an Intel India Maker Lab accelerated startup) backed by Government of Kerala, through its business-friendly industrial policy. The company is formed with the guidance and support of Intel to manufacture IT products in India.</p>
+
+
+
+<p class="has-medium-font-size">Coconics – the new public-private company setup in Kerala, their laptops will be completely made in India and are promised to adhere to global standards in the world of laptops. Available to buy online at <a rel="noreferrer noopener" href="https://www.amazon.in/Coconics-Enabler-C1314W-Windows-Product/dp/B085TPKQ4S" target="_blank"><strong>Amazon</strong></a>. </p>
+
+
+
+<p class="has-medium-font-size">Kerala, apart from being known for its tourism hub and natural beauty, the state is emerging out as a Technological hub and recently we heard that the state will offer their own brand of laptop. A major step towards transformation and technology will bring a huge revolution in the state. Check out a <a href="https://youtu.be/k-KCD-Cz-SE" target="_blank" rel="noreferrer noopener">short video</a> on Coconics Laptops.</p>
+
+
+
+<p class="has-medium-font-size"><button type="button" class="button share-btn">Share</button> the love, not the virus!</p>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+									
+	<article id="post-1411" class="post-1411 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/news/coconics-to-supply-made-india-laptops-to-kerala-govt/" title="Permalink to Coconics to supply made in India laptops to Kerala Govt." rel="bookmark">Coconics to supply made in India laptops to Kerala Govt.</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/news/coconics-to-supply-made-india-laptops-to-kerala-govt/" title="Posted June 10, 2020 @ 3:19 am" rel="bookmark"><time class="entry-date" datetime="2020-06-10T03:19:06+00:00" itemprop="datePublished">June 10, 2020</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/news/" rel="category tag">News</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/news/coconics-to-supply-made-india-laptops-to-kerala-govt/#respond" title="Comment on Coconics to supply made in India laptops to Kerala Govt.">No Comments</a></span></div>							<a href="/news/coconics-to-supply-made-india-laptops-to-kerala-govt/" title="Permalink to Coconics to supply made in India laptops to Kerala Govt.">
+					<img width="792" height="300" src="/wp-content/uploads/Coconics-1000x561-1-792x300.jpg" class="attachment-post_feature_full_width size-post_feature_full_width wp-post-image" alt="Coconics - Made in India Laptops" decoding="async">				</a>
+					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				
+<p class="has-text-align-left has-medium-font-size"><strong>Home-grown joint venture hardware manufacturer from Kerala, Coconics has clinched an order, through competitive bidding, to supply 50% of the mid-level laptops to the Kerala government for the next six months. The deal is expected to save the State <strong>government</strong></strong> <strong>up to Rs.16,000 on a single machine!</strong></p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p>“The demand for electronic equipment and systems is growing tremendously across the country and Coconics is equipped to participate in any competitive bidding at the national level,” said M. Sivasankar, Secretary, Electronics and IT.</p></blockquote>
+
+
+
+<p class="has-medium-font-size">Coconics – a new public-private company setup in Kerala by UST Global, KELTRON, KSIDC and Acceleron Labs, secured the order in the face of stiff competition from multinational giants. The agreement, which is part of the government’s cost-saving demand aggregation policy, marks a public-private partnership that will boost the electronic hardware ecosystem in the State. The government had decided on a policy of demand aggregation to purchase its requirements through the Centralised Procurement and Rate Contract System (CPRCS), marking a departure from the practice of departments making separate purchases. The State Department of Electronics and Information Technology had floated the e-tenders through Keltron. In the bidding, Coconics quoted the lowest price.</p>
+
+
+
+<p class="has-medium-font-size">The laptops are being made at Coconics’ state of the art manufacturing plant in Monvila on the outskirts of Thiruvananthapuram at Keltron’s printed circuit board making centre at Thiruvananthapuram, Kerala.</p>
+
+
+
+<ul class="wp-block-list"><li>Coconics will offer three laptop models initially to the public and is available on Amazon.</li><li>C314 series is a drop and water resistant, 14-inch laptop specifically designed for businesses. </li><li><strong>Coconics Enabler C1314W – <strong>Configuration:</strong></strong> <strong>Ubuntu. Intel Dual Core i3 7100U/ 8GB DDR3L / 1TB /14.1 inch. Price: Rs.29,250</strong>.</li><li><strong>Coconics Enabler C1314W – <strong>Configuration:</strong></strong> <strong>Windows 10 Home. Intel Dual Core i3 7100U/ 8GB DDR3L / 1TB /14.1 inch. Price: <strong>Rs.</strong>35,680. Price for the 4GB/500GB variant is Rs.27,965.00.</strong> </li><li><strong>Coconics Enabler C1314W – Configuration: Windows 10 Pro. Intel Dual Core i3 7100U/ 4GB DDR3L / 500 GB /14.1 inch. Price: <strong>Rs.</strong>39,450.</strong></li><li>The CC11A is a lightweight notebook aimed at educational institutions. CC11A is an 11-inch lightweight laptop, designed specifically for the students.</li><li>CC11B is an 11-inch tablet cum notebook, with a metallic casing and trendy look. This model is easy to carry around and specifically designed for frequent travelers.</li><li>All the laptop models have a long battery back-up of 8 hours.</li></ul>
+
+
+
+<p class="has-medium-font-size">Coconics, which has the support of global chip maker giant Intel, has a manufacturing unit at Manvila in Thiruvananthapuram. The purchase agreement with Coconics will enable the government to offset the impact of frequent price hike in the open market against its growing demand for hardware systems. As per the agreement, a laptop using open source software is priced at Rs.22,896 against the open market price of Rs.38,902. Similarly, the price of the system using licensed software is priced at Rs.33,762, while the open market price is as high as Rs.49,149. For the public, the products is available to buy online at <a rel="noreferrer noopener" href="https://www.amazon.in/Coconics-Enabler-C1314W-Windows-Product/dp/B085TPKQ4S" target="_blank"><strong>Amazon</strong></a>. </p>
+
+
+
+<p class="has-medium-font-size"><button type="button" class="button share-btn">Share</button> the love, not the virus!</p>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+									
+	<article id="post-567" class="post-567 post type-post status-publish format-standard hentry category-mobile-apps-development tag-mobile-apps tag-native-vs-hybrid-app-development">
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/mobile-apps-development/native-vs-hybrid-app-development/" title="Permalink to Native vs hybrid app development" rel="bookmark">Native vs hybrid app development</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/mobile-apps-development/native-vs-hybrid-app-development/" title="Posted September 21, 2019 @ 2:54 pm" rel="bookmark"><time class="entry-date" datetime="2019-09-21T14:54:49+00:00" itemprop="datePublished">September 21, 2019</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/mobile-apps-development/" rel="category tag">Mobile Apps</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/mobile-apps-development/native-vs-hybrid-app-development/#respond" title="Comment on Native vs hybrid app development">No Comments</a></span></div>					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				<h2>Mobile apps: Native apps vs hybrid apps</h2>
+<p><strong>Native or hybrid… What’s the difference?</strong><br>
+<em>Understanding your mobile application development options</em></p>
+<h3>Native apps</h3>
+<p><a href="http://www.android.com/" title="Android home" target="_blank" rel="noopener noreferrer"><img decoding="async" src="http://allisnow.com/images/themes/android/logo/image_rotator.php" width="150" style="float:right; padding:5px; margin-left:10px;" alt="Google Android operating system" border="0"></a>Native apps are platform-specific software specifically built for devices like <a href="http://www.android.com/" title="Android" target="_blank" rel="noopener noreferrer">Android</a> or <a href="https://www.apple.com/iphone/" title="iPhones - Apple" target="_blank" rel="noopener noreferrer">iPhone</a>.</p>
+<p>Native apps can be downloaded and installed from an app store (such as <a href="https://play.google.com/store/apps?hl=en" title="Google Play app store" target="_blank" rel="noopener noreferrer">Google Play</a> or <a href="https://itunes.apple.com/us/genre/mobile-software-applications/id36?mt=8" title="Apps at iTunes - Apple" target="_blank" rel="noopener noreferrer">Apple’s app store</a>).</p>
+<p>Native apps are developed specifically for one platform, and can take full advantage of all that particular device features like its camera, GPS, <a href="http://en.wikipedia.org/wiki/Accelerometer" title="Accelerometer - Wikipedia" target="_blank" rel="noopener noreferrer">accelerometer</a>, compass, the list of contacts, and so on.</p>
+<p><a href="https://play.google.com/store/apps?hl=en" title="Google Play app store" target="_blank" rel="noopener noreferrer"><img decoding="async" src="http://www.tresbearmusic.com/images/themes/logos/google-play/Google_Play_Logo_2855-205x.png" width="205" style="float:left; padding:5px; margin-right:10px;" alt="Google Play logo" border="0"></a>Native app development can be used for resource- or speed-intensive applications such as gaming. Separate native apps must be developed for individual device types. For example, an app built for the iPhone works only works on the iPhone; respectively, apps built for Android only work on Android smartphones &amp; other Android devices.</p>
+<p>Native apps can use the device’s notification system, for example, and can even work offline. Check out <a href="http://www.androiderrors.com/" target="_blank" rel="noopener noreferrer">AndroidErrors.com</a>.</p>
+<h3>Hybrid apps</h3>
+<p>Hybrid apps are just mobile-optimized webpages that look like an app. They are run by a mobile browser and they render HTML web pages and are typically written in HTML5.</p>
+<p><img decoding="async" src="http://allisnow.com/images/themes/android/phone/image_rotator.php" width="320" style="float:right; padding:5px; margin-left:10px;" alt="Google Android operating system" border="0">In a Hybrid app, one set of code can work on various devices without having to do much device specific coding, even though it will compromise on performance and features, you don’t need to maintain different software for various devices for the same application.</p>
+<p>Users initially access them as they would access any web page. Then they navigate to a special URL and have the option of “installing”. There is nothing to install actually, as they are only bookmarking that page on their home screen.</p>
+<p>So, according to your requirement, you can choose the development route that you intend to take whether you need to build a <strong>Native App</strong> or a <strong>Hybrid App</strong>. Check out <a href="http://www.phonegap.com/" target="_blank" rel="noopener noreferrer">PhoneGap</a> for Hybrid App development tools using HTML, CSS, and JavaScript.</p>
+<p>HTML5 web apps are becoming increasingly popular; with HTML5, one can obtain functionality similar to that of a native app within the browser. Nowadays, as more and more sites use HTML5, the distinction between <em>web apps</em> and <em>standard web pages</em> are becoming narrower.</p>
+<h2>Resources: Native app development vs hybrid app development</h2>
+<ul>
+<li><a href="https://play.google.com/store/apps?hl=en" title="Google Play app store" target="_blank" rel="noopener noreferrer">Google Play app store</a></li>
+<li><a href="http://www.apple.com/itunes/charts/free-apps/" title="Top free apps - Apple's iTunes" target="_blank" rel="noopener noreferrer">Top free apps – Apple’s iTunes</a></li>
+<li><a href="https://itunes.apple.com/us/genre/mobile-software-applications/id36?mt=8" title="Browse the apps at iTunes" target="_blank" rel="noopener noreferrer">Browse the apps at iTunes</a></li>
+</ul>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+									
+	<article id="post-1080" class="post-1080 post type-post status-publish format-standard has-post-thumbnail hentry category-testimonials">
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/testimonials/sanu-kochi-salesforce/" title="Permalink to Sanu – Kochi" rel="bookmark">Sanu – Kochi</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/testimonials/sanu-kochi-salesforce/" title="Posted August 2, 2019 @ 5:58 pm" rel="bookmark"><time class="entry-date" datetime="2019-08-02T17:58:58+00:00" itemprop="datePublished">August 2, 2019</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/testimonials/" rel="category tag">Testimonials</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/testimonials/sanu-kochi-salesforce/#respond" title="Comment on Sanu – Kochi">No Comments</a></span></div>							<a href="/testimonials/sanu-kochi-salesforce/" title="Permalink to Sanu – Kochi">
+					<img width="792" height="300" src="/wp-content/uploads/Sanu-salesforce-792x300.jpeg" class="attachment-post_feature_full_width size-post_feature_full_width wp-post-image" alt="sanu-kochi" decoding="async">				</a>
+					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				
+<p>“Colbridge gives you the best environment to learn Salesforce. I learned a lot about administering Sales Cloud, Service Cloud, Marketing Cloud and more. I was able to cover some good ground on Salesforce Development in Visualforce and Apex programming. Visit Colbridge and share your ideas, then see how Salesforce shows the magic.” </p>
+
+
+
+<p></p>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+									
+	<article id="post-1075" class="post-1075 post type-post status-publish format-standard has-post-thumbnail hentry category-testimonials">
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/testimonials/jess-houston-salesforce/" title="Permalink to Jess – Houston" rel="bookmark">Jess – Houston</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/testimonials/jess-houston-salesforce/" title="Posted August 2, 2019 @ 5:43 pm" rel="bookmark"><time class="entry-date" datetime="2019-08-02T17:43:21+00:00" itemprop="datePublished">August 2, 2019</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/testimonials/" rel="category tag">Testimonials</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/testimonials/jess-houston-salesforce/#respond" title="Comment on Jess – Houston">No Comments</a></span></div>							<a href="/testimonials/jess-houston-salesforce/" title="Permalink to Jess – Houston">
+					<img width="494" height="300" src="/wp-content/uploads/jess-houston-494x300.jpeg" class="attachment-post_feature_full_width size-post_feature_full_width wp-post-image" alt="jess-houston" decoding="async" loading="lazy">				</a>
+					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				
+<p>“I was looking for a good Salesforce instructor for the last one year. Luckily I found Colbridge. I flew from Texas to Kochi. Mr. Colbridge’s one to one class was amazing.  He has excellent communication skills and is full of energy.  If you’re looking to learn Salesforce, I highly suggest Colbridge Web Logics.”</p>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+									
+	<article id="post-1062" class="post-1062 post type-post status-publish format-standard has-post-thumbnail hentry category-testimonials">
+				<header class="entry-header">
+							<h1 class="entry-title">
+					<a href="/testimonials/dave-salesforce-testing/" title="Permalink to Dave – Sydney" rel="bookmark">Dave – Sydney</a>
+				</h1>
+						<div class="header-meta"><i class="fa fa-calendar" aria-hidden="true"></i> <a href="/testimonials/dave-salesforce-testing/" title="Posted August 2, 2019 @ 4:57 pm" rel="bookmark"><time class="entry-date" datetime="2019-08-02T16:57:45+00:00" itemprop="datePublished">August 2, 2019</time></a><i class="fa fa-pencil" aria-hidden="true"></i> <address class="author vcard"><a class="url fn n" href="/author/cwl/" title="View all posts by CWL" rel="author">CWL</a></address><span class="post-categories"><a href="/blog/testimonials/" rel="category tag">Testimonials</a></span><span class="comments-link"><i class="fa fa-comment" aria-hidden="true"></i> <a href="/testimonials/dave-salesforce-testing/#respond" title="Comment on Dave – Sydney">No Comments</a></span></div>							<a href="/testimonials/dave-salesforce-testing/" title="Permalink to Dave – Sydney">
+					<img width="792" height="300" src="/wp-content/uploads/WhatsApp-Image-2019-08-02-at-8.02.32-AM-792x300.jpeg" class="attachment-post_feature_full_width size-post_feature_full_width wp-post-image" alt="dave" decoding="async" loading="lazy">				</a>
+					</header> <!-- /.entry-header -->
+
+					<div class="entry-content">
+				
+<p> “If you are keen at getting your hands dirty in Salesforce, please do pay a visit to Colbridge where you have the liberty to dive deep. Shoot your queries and questions for prompt clarifications, and moreover, its guaranteed you will get a structured training in different concepts of Salesforce cloud computing world.” </p>
+							</div> <!-- /.entry-content -->
+		
+		<footer class="entry-meta">
+											</footer> <!-- /.entry-meta -->
+	</article> <!-- /#post -->
+				
+						<nav role="navigation" id="nav-below" class="site-navigation paging-navigation">
+			<h3 class="assistive-text">Post navigation</h3>
+
+			
+		</nav><!-- #nav-below -->
+		
+			
+		</div> <!-- /.col.grid_8_of_12 -->
+			<div class="col grid_4_of_12">
+
+		<div id="secondary" class="widget-area" role="complementary">
+			
+		<aside id="recent-posts-2" class="widget widget_recent_entries">
+		<h3 class="widget-title">Recent Posts</h3>
+		<ul>
+											<li>
+					<a href="/news/coconics-to-supply-made-india-laptops-to-kerala-govt/">Coconics to supply made in India laptops to Kerala Govt.</a>
+									</li>
+											<li>
+					<a href="/news/laptops-made-in-india-for-the-world/">Laptops Made in India for the World – A laptop that’s not made in China!</a>
+									</li>
+											<li>
+					<a href="/mobile-apps-development/native-vs-hybrid-app-development/">Native vs hybrid app development</a>
+									</li>
+											<li>
+					<a href="/testimonials/sanu-kochi-salesforce/">Sanu – Kochi</a>
+									</li>
+											<li>
+					<a href="/testimonials/jess-houston-salesforce/">Jess – Houston</a>
+									</li>
+											<li>
+					<a href="/testimonials/dave-salesforce-testing/">Dave – Sydney</a>
+									</li>
+					</ul>
+
+		</aside><aside id="categories-2" class="widget widget_categories"><h3 class="widget-title">Blog Categories</h3><form action="" method="get"><label class="screen-reader-text" for="cat">Blog Categories</label><select name="cat" id="cat" class="postform">
+	<option value="-1">Select Category</option>
+	<option class="level-0" value="8">Mobile Apps</option>
+	<option class="level-0" value="11">News</option>
+	<option class="level-0" value="14">Testimonials</option>
+</select>
+</form><script type="text/javascript">
+/* <![CDATA[ */
+
+( ( dropdownId ) => {
+	const dropdown = document.getElementById( dropdownId );
+	function onSelectChange() {
+		setTimeout( () => {
+			if ( 'escape' === dropdown.dataset.lastkey ) {
+				return;
+			}
+			if ( dropdown.value && parseInt( dropdown.value ) > 0 && dropdown instanceof HTMLSelectElement ) {
+				dropdown.parentElement.submit();
+			}
+		}, 250 );
+	}
+	function onKeyUp( event ) {
+		if ( 'Escape' === event.key ) {
+			dropdown.dataset.lastkey = 'escape';
+		} else {
+			delete dropdown.dataset.lastkey;
+		}
+	}
+	function onClick() {
+		delete dropdown.dataset.lastkey;
+	}
+	dropdown.addEventListener( 'keyup', onKeyUp );
+	dropdown.addEventListener( 'click', onClick );
+	dropdown.addEventListener( 'change', onSelectChange );
+})( "cat" );
+
+//# sourceURL=WP_Widget_Categories%3A%3Awidget
+/* ]]> */
+</script>
+</aside><aside id="archives-2" class="widget widget_archive"><h3 class="widget-title">Archives</h3>
+			<ul>
+					<li><a href="/2020/06/">June 2020</a> (2)</li>
+	<li><a href="/2019/09/">September 2019</a> (1)</li>
+	<li><a href="/2019/08/">August 2019</a> (3)</li>
+			</ul>
+
+			</aside>
+		</div> <!-- /#secondary.widget-area -->
+
+	</div> <!-- /.col.grid_4_of_12 -->
+
+	</div> <!-- /#primary.site-content.row -->
+
+
+			</div> <!-- /#maincontentcontainer -->
+
+	<div id="footercontainer">
+
+		<footer class="site-footer row" role="contentinfo">
+
+													<div class="col grid_3_of_12">
+							<div class="widget-area" role="complementary">
+								<aside id="media_image-2" class="widget widget_media_image"><a href="/salesforce-cloud-computing-training-ernakulam-kochi/"><img width="300" height="149" src="/wp-content/uploads/logo-salesforce-png-454-300x149.png" class="image wp-image-1034  attachment-full size-full" alt="" style="max-width: 100%; height: auto;" decoding="async" loading="lazy"></a></aside>							</div>
+						</div> <!-- /.col.grid_3_of_12 -->
+											<div class="col grid_3_of_12">
+							<div class="widget-area" role="complementary">
+								<aside id="text-8" class="widget widget_text"><h3 class="widget-title">California</h3>			<div class="textwidget"><p>Colbridge Technologies, Inc.<br>
+Suite 260<br>
+26041 Cape Dr.<br>
+Laguna Niguel, CA 92677</p>
+</div>
+		</aside>							</div>
+						</div> <!-- /.col.grid_3_of_12 -->
+											<div class="col grid_3_of_12">
+							<div class="widget-area" role="complementary">
+								<aside id="text-7" class="widget widget_text"><h3 class="widget-title">India</h3>			<div class="textwidget"><p>Colbridge Web Logics<br>
+OS 18, G.C.D.A. Complex<br>
+Marine Drive, Ernakulam<br>
+Cochin 682031, Kerala</p>
+</div>
+		</aside>							</div>
+						</div> <!-- /.col.grid_3_of_12 -->
+											<div class="col grid_3_of_12">
+							<div class="widget-area" role="complementary">
+								<aside id="nav_menu-2" class="widget widget_nav_menu"><h3 class="widget-title">Links</h3><div class="menu-footer-links-menu-container"><ul id="menu-footer-links-menu" class="menu"><li id="menu-item-1014" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1014"><a href="/contact-us/">Contact</a></li>
+<li id="menu-item-998" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-998"><a href="/salesforce-cloud-computing-training-ernakulam-kochi/" title="Salesforce Cloud Computing Training in Ernakulam, Kochi, Kerala">Salesforce Training</a></li>
+<li id="menu-item-995" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-995"><a href="/salesforce-sfdc-project-development-and-customization-charges-in-kochi-ernakulam-kerala/" title="Salesforce development and customization in Kochi, Ernakulam, Kerala">Salesforce Development</a></li>
+<li id="menu-item-2057" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2057"><a href="/website-designing-in-ernakulam-kochi-kerala/" title="Website Designing in Kochi, India">Website Designing</a></li>
+</ul></div></aside><aside id="custom_html-3" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/5e3bc457a89cda5a18847069/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script--></div></aside><aside id="custom_html-6" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><!--Start of Share Script-->
+<script>
+const shareBtn = document.querySelector('.share-btn');
+const ogBtnContent = shareBtn.textContent;
+const title = document.querySelector('h1').textContent;
+const url = document.querySelector('link[rel=canonical]') &&
+            document.querySelector('link[rel=canonical]').href ||
+            window.location.href;
+
+shareBtn.addEventListener('click', () => {
+  if (navigator.share) {
+    navigator.share({
+      title,
+      url
+    }).then(() => {
+      showMessage(shareBtn, 'Thanks! 😄');
+    })
+    .catch(err => {
+      showMessage(shareBtn, `Couldn't share 🙁`);
+    });
+  } else {
+    showMessage(shareBtn, 'Sorry, not supported 🙁');
+  }
+});
+
+function showMessage(element, msg) {
+  element.textContent = msg;
+  setTimeout(() => {
+    element.textContent = ogBtnContent;
+  }, 2000);
+}
+</script>
+<!--End of Share Script--></div></aside>							</div>
+						</div> <!-- /.col.grid_3_of_12 -->
+					
+			
+		</footer> <!-- /.site-footer.row -->
+
+		<div class="row smallprint"><div><a href="tel:+919447050743" style="color: #e6e6e6;text-decoration: none;font-family:'PT Sans'">Call/Whatsapp/Telegram +91-94470 50743</a></div>
+<div>Email <a href="mailto:info@colbridge.com" style="color: #e6e6e6;text-decoration: none;font-family:'PT Sans'" target="_blank" rel="nofollow noopener">info@colbridge.com</a> – <a title="home page" href="/" style="color: #e6e6e6;text-decoration: none;font-family:'PT Sans'">HOME</a></div>
+<div class="row smallprint"><span style="font-size: medium">© Colbridge Web Logics.  All rights reserved. </span></div>
+</div> <!-- /.smallprint -->
+	</div> <!-- /.footercontainer -->
+
+</div> <!-- /.#wrapper.hfeed.site -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/quark/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" src="/wp-includes/js/imagesloaded.min.js?ver=5.0.0" id="imagesloaded-js"></script>
+<script type="text/javascript" src="/wp-includes/js/masonry.min.js?ver=4.2.2" id="masonry-js"></script>
+<script type="text/javascript" src="/wp-content/plugins/organic-customizer-widgets-del-me/public/js/masonry-setup.js?ver=1.0" id="organic-widgets-masonry-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+</body>
+
+</html>
